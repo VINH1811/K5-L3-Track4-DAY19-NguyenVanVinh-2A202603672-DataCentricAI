@@ -1,4 +1,4 @@
-# Bonus ⭐ — "đêm giả" có thay được đêm thật không?
+# Bonus  — "đêm giả" có thay được đêm thật không?
 
 **Thiết lập.** C = D19-v1 + 60 bản `lam_toi` của các khung train ban ngày (cùng số khung với 60 khung pool đã gửi ở B, nguồn `aug` có khung cha, không tốn suất). Cùng giao thức đã khóa với A, B: YOLO26n, 15 epoch, `imgsz=640`, seed 0, test niêm phong `TEST_SHA 85e9b4cd…`, lát tối `do_sang < 70`.
 
